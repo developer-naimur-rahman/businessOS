@@ -437,7 +437,7 @@ export default function CheckoutPage() {
                     </div>
                     <div>
                       <span className="font-bold text-slate-900 text-sm block">Bank / Card Transfer</span>
-                      <span className="text-xs text-slate-500 leading-tight block mt-0.5">Direct Dutch-Bangla / City Bank transfer</span>
+                      <span className="text-xs text-slate-500 leading-tight block mt-0.5">Direct Dutch-Bangla Bank transfer</span>
                     </div>
                   </div>
 
@@ -576,7 +576,7 @@ export default function CheckoutPage() {
                   <div className="bg-blue-50/60 rounded-2xl p-5 border border-blue-200 space-y-4 animate-in fade-in duration-300">
                     <div className="flex items-start justify-between">
                       <div>
-                        <h4 className="font-bold text-slate-900 text-sm">Corporate Bank Account Details</h4>
+                        <h4 className="font-bold text-slate-900 text-sm">Bank Account Details</h4>
                         <p className="text-xs text-slate-600 mt-1">Transfer via NPSB / BEFTN / Online Banking:</p>
                       </div>
                       <span className="text-xs font-bold text-blue-700 bg-blue-100 px-3 py-1 rounded-full">
@@ -585,10 +585,11 @@ export default function CheckoutPage() {
                     </div>
 
                     <div className="bg-white p-3.5 rounded-xl border border-blue-100 text-xs space-y-1 text-slate-700">
-                      <p><strong>Bank:</strong> City Bank PLC / Dutch-Bangla Bank</p>
-                      <p><strong>Account Name:</strong> BusinessOS Retail & Digital Printing</p>
-                      <p><strong>Account Number:</strong> 109-120-459821</p>
-                      <p><strong>Branch:</strong> Savar Branch, Dhaka</p>
+                      <p><strong>Bank:</strong> Dutch-Bangla Bank (NexusPay)</p>
+                      <p><strong>Account Name:</strong> Naimur Rahman Emon</p>
+                      <p><strong>Account Number:</strong> 7017341369190</p>
+                      <p><strong>Branch:</strong> Hemayetpur Branch</p>
+                      <p><strong>Routing Number:</strong> 090260500</p>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
