@@ -464,11 +464,11 @@ export default function CheckoutPage() {
                     <div className="flex items-center justify-between bg-white px-4 py-3 rounded-xl border border-pink-100">
                       <div>
                         <p className="text-[11px] text-slate-400 font-semibold uppercase">bKash Merchant/Personal Number</p>
-                        <p className="text-base font-bold text-slate-900 tracking-wider">01712-345678</p>
+                        <p className="text-base font-bold text-slate-900 tracking-wider">01734-108616</p>
                       </div>
                       <button
                         type="button"
-                        onClick={() => handleCopyMerchantNumber("01712345678")}
+                        onClick={() => handleCopyMerchantNumber("01734108616")}
                         className="control-button-secondary h-8 px-3 rounded-lg text-xs font-semibold flex items-center gap-1.5"
                       >
                         {copiedNumber ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
@@ -528,11 +528,11 @@ export default function CheckoutPage() {
                     <div className="flex items-center justify-between bg-white px-4 py-3 rounded-xl border border-orange-100">
                       <div>
                         <p className="text-[11px] text-slate-400 font-semibold uppercase">Nagad Merchant/Personal Number</p>
-                        <p className="text-base font-bold text-slate-900 tracking-wider">01712-345678</p>
+                        <p className="text-base font-bold text-slate-900 tracking-wider">01734-108616</p>
                       </div>
                       <button
                         type="button"
-                        onClick={() => handleCopyMerchantNumber("01712345678")}
+                        onClick={() => handleCopyMerchantNumber("01734108616")}
                         className="control-button-secondary h-8 px-3 rounded-lg text-xs font-semibold flex items-center gap-1.5"
                       >
                         {copiedNumber ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}

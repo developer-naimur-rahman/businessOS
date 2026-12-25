@@ -76,7 +76,7 @@ const FAQS: FAQItem[] = [
     id: "pay-1",
     category: "payments",
     question: "How do I pay using bKash or Nagad?",
-    answer: "At checkout, select bKash or Nagad. You will see our official Merchant/Personal payment number (01712-345678). Open your bKash or Nagad app, complete 'Send Money' or 'Merchant Payment' for the exact order total, and enter your 11-digit sender phone number and the Transaction ID (TrxID) into the checkout form. Our billing team will verify it promptly."
+    answer: "At checkout, select bKash or Nagad. You will see our official Merchant/Personal payment number (01734-108616). Open your bKash or Nagad app, complete 'Send Money' or 'Merchant Payment' for the exact order total, and enter your 11-digit sender phone number and the Transaction ID (TrxID) into the checkout form. Our billing team will verify it promptly."
   },
   {
     id: "pay-2",

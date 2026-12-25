@@ -1132,8 +1132,8 @@ function ServiceRequestContent() {
             <label className="text-xs font-bold text-slate-800 block">পেমেন্ট মাধ্যম:</label>
             <div className="flex gap-3">
               {[
-                { key: 'BKASH', label: 'বিকাশ (bKash Send/Pay)', no: '01711-223344 (Personal)' },
-                { key: 'NAGAD', label: 'নগদ (Nagad)', no: '01811-998877 (Personal)' },
+                { key: 'BKASH', label: 'বিকাশ (bKash Send/Pay)', no: '01734-108616 (Personal)' },
+                { key: 'NAGAD', label: 'নগদ (Nagad)', no: '01734-108616 (Personal)' },
                 { key: 'CASH_AT_COUNTER', label: 'দোকানে এসে ক্যাশ পরিশোধ', no: 'কাউন্টারে পে করবেন' },
               ].map((m) => (
                 <button
