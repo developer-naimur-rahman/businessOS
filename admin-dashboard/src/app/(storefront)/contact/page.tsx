@@ -89,8 +89,8 @@ export default function ContactPage() {
             </div>
             <h3 className="font-bold text-slate-900 text-base mb-1">Phone & WhatsApp</h3>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Support: +880 1712-345678<br />
-              WhatsApp: +880 1812-345678
+              Support: +880 1734-108616<br />
+              WhatsApp: +880 1734-108616
             </p>
           </div>
 
@@ -246,12 +246,12 @@ export default function ContactPage() {
                 Send your print files, document requirements, or query directly to our studio operators for instant price quotes and proofs.
               </p>
               <a
-                href="https://wa.me/8801712345678"
+                href="https://wa.me/8801734108616"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm px-6 py-3 rounded-full inline-flex items-center gap-2 shadow-sm transition-colors"
               >
-                <MessageSquare className="w-4 h-4" /> Open WhatsApp (+880 1712-345678)
+                <MessageSquare className="w-4 h-4" /> Open WhatsApp (+880 1734-108616)
               </a>
             </div>
 

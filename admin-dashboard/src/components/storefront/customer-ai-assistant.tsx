@@ -516,7 +516,7 @@ export default function CustomerAiAssistant() {
             <div className="flex items-center justify-between mt-2 px-1 text-[10px] text-slate-400">
               <span>বাংলা, English বা বাংলিশে লিখুন</span>
               <a
-                href="https://wa.me/8801712345678?text=Hello%20BusinessOS%20Support"
+                href="https://wa.me/8801734108616?text=Hello%20BusinessOS%20Support"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-emerald-600 hover:underline flex items-center gap-1 font-medium"

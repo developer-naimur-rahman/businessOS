@@ -337,7 +337,7 @@ export default function ShippingPolicyPage() {
               Contact Support
             </Link>
             <a 
-              href="https://wa.me/8801712345678" 
+              href="https://wa.me/8801734108616" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition-colors"

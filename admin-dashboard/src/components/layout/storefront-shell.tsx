@@ -497,7 +497,7 @@ export default function StorefrontShell({ children }: { children: React.ReactNod
 
       {/* Floating WhatsApp Live Chat Button */}
       <a
-        href="https://wa.me/8801712345678?text=Hello%20BusinessOS,%20I%20have%20an%20inquiry%20regarding..."
+        href="https://wa.me/8801734108616?text=Hello%20BusinessOS,%20I%20have%20an%20inquiry%20regarding..."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"

@@ -223,7 +223,7 @@ export default function PublicTrackerPage() {
               {/* WhatsApp Support Button */}
               <div className="pt-2 flex justify-center">
                 <a
-                  href={`https://wa.me/8801700000000?text=${encodeURIComponent(`Hello, I am tracking my token #${result.referenceNumber}. Can I get an update?`)}`}
+                  href={`https://wa.me/8801734108616?text=${encodeURIComponent(`Hello, I am tracking my token #${result.referenceNumber}. Can I get an update?`)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 hover:text-emerald-300 transition-colors"

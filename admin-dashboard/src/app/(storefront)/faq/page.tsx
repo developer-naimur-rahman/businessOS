@@ -28,7 +28,7 @@ const FAQS: FAQItem[] = [
     id: "ord-3",
     category: "orders",
     question: "Can I modify or cancel my order after placing it?",
-    answer: "If your order has not yet entered 'PROCESSING' status, you can request modifications or cancellation by contacting our support team via WhatsApp (+880 1712-345678) or calling our Hemayetpur store. Orders that have already been printed or dispatched with a courier cannot be cancelled."
+    answer: "If your order has not yet entered 'PROCESSING' status, you can request modifications or cancellation by contacting our support team via WhatsApp (+880 1734-108616) or calling our Hemayetpur store. Orders that have already been printed or dispatched with a courier cannot be cancelled."
   },
 
   // Custom Printing & Photocopy
@@ -252,7 +252,7 @@ export default function FAQPage() {
               <MessageSquare className="w-4 h-4" /> Contact Support
             </Link>
             <a
-              href="tel:+8801712345678"
+              href="tel:+8801734108616"
               className="control-button-secondary h-11 px-6 rounded-full text-xs font-semibold inline-flex items-center gap-2"
             >
               <Phone className="w-4 h-4" /> Call Store

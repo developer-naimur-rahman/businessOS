@@ -248,7 +248,7 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <h5 className="text-sm font-bold text-slate-900">Direct Customer Helpline</h5>
-                    <p className="text-xs text-slate-600">+880 1712-345678 (Voice &amp; WhatsApp Support)</p>
+                    <p className="text-xs text-slate-600">+880 1734-108616 (Voice &amp; WhatsApp Support)</p>
                   </div>
                 </div>
               </div>
@@ -270,7 +270,7 @@ export default function AboutPage() {
                   Send Inquiry Online
                 </Link>
                 <a
-                  href="https://wa.me/8801712345678"
+                  href="https://wa.me/8801734108616"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors flex items-center justify-center gap-2"
